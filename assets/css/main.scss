@@ -10,6 +10,8 @@
  *
 */
 
+$link-color: #0077cc;
+
 @import "vendor/breakpoint/breakpoint"; // media query mixins
 @import "variables";
 @import "mixins";
@@ -40,11 +42,9 @@
 
 /* Hyperlink appearance */
 a {
-    color: #0077cc;
     text-decoration: underline;
 }
 
 a:hover {
     color: #ff6600;
-    text-decoration: none;
 }
