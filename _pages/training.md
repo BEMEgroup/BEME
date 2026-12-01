@@ -20,6 +20,7 @@ author_profile: true
 - Gaël Chauchadis (2024, ENSTA Bretagne) at COB
 - Gaétan deKat (2025, ENSTA Bretagne) at COB
 - Geoffroy Tourneux (2025, ENSTA Bretagne) at COB
+- Asrat T. Asresu (2026, Ca' Foscari University Venezia) at COG/X 
 
 ## Courses offered
 
