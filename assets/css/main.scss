@@ -37,3 +37,14 @@
 @import "vendor/font-awesome/font-awesome";
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
+
+/* Hyperlink appearance */
+a {
+    color: #0077cc;
+    text-decoration: underline;
+}
+
+a:hover {
+    color: #ff6600;
+    text-decoration: none;
+}
